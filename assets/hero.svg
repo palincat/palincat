@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-<title id="title">palincat — independent projects</title><desc id="description">A deep blue-black star-trail horizon with a restrained handle.</desc>
+<title id="title">palincat — independent projects</title><desc id="description">A deep blue-black star-trail horizon with the name Alin.</desc>
 <defs>
  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1326"/><stop offset="1" stop-color="#030812"/></linearGradient>
  <radialGradient id="haze"><stop stop-color="#244d78" stop-opacity=".6"/><stop offset="1" stop-color="#152a4a" stop-opacity="0"/></radialGradient>
@@ -40,7 +40,7 @@
  
  
  
- <text x="64" y="194" fill="#f0f7ff" font-family="Cascadia Mono, Consolas, Liberation Mono, monospace" font-weight="400" font-size="74" letter-spacing="-3">@palincat</text>
+ <text x="64" y="194" fill="#f0f7ff" font-family="Cascadia Mono, Consolas, Liberation Mono, monospace" font-weight="400" font-size="74" letter-spacing="-3">Alin</text>
 </g>
 <rect x="1" y="1" width="1198" height="338" rx="24" fill="none" stroke="#35516a" stroke-width="2"/>
 </svg>

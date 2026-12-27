@@ -1,1 +1,1 @@
-![@palincat](assets/hero.svg)
+![Alin](assets/hero.svg)
